@@ -1,0 +1,16 @@
+{"level":"info","message":"Database connected successfully","timestamp":"2026-07-13T19:49:15.425Z"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-07-13T19:49:15.429Z"}
+{"level":"error","message":"Request failed Restaurant slug already exists","method":"POST","path":"/api/restaurants","stack":"Error: Restaurant slug already exists\n    at Object.createRestaurant (C:\\SAKURA\\Finance Application\\restaurant-backend\\src\\services\\restaurantService.js:11:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async createRestaurant (C:\\SAKURA\\Finance Application\\restaurant-backend\\src\\controllers\\restaurantController.js:6:13)","timestamp":"2026-07-13T19:49:45.577Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-07-13T19:53:05.216Z"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-07-13T19:53:05.220Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-07-13T19:53:22.967Z"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-07-13T19:53:22.971Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-07-13T19:53:49.275Z"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-07-13T19:53:49.279Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-07-13T19:54:07.837Z"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-07-13T19:54:07.841Z"}
+{"level":"error","message":"Request failed Restaurant not found","method":"GET","path":"/api/restaurants/f4bde","stack":"Error: Restaurant not found\n    at Object.getRestaurantById (C:\\SAKURA\\Finance Application\\restaurant-backend\\src\\services\\restaurantService.js:14:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async getRestaurantById (C:\\SAKURA\\Finance Application\\restaurant-backend\\src\\controllers\\restaurantController.js:21:13)","timestamp":"2026-07-13T19:59:10.559Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-07-13T20:05:49.189Z"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-07-13T20:05:49.192Z"}
+{"level":"info","message":"Database connected successfully","timestamp":"2026-07-16T09:54:19.294Z"}
+{"level":"info","message":"Server is running on port 3000","timestamp":"2026-07-16T09:54:19.299Z"}
